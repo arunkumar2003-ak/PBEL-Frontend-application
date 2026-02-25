@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FoodyGo - Location</title>
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="logo.avif">
+
+<style>
+body{
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+.location-hero{
+    height: 60vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    background: linear-gradient(rgba(0,0,0,0.6),rgba(0,0,0,0.6)),
+                url("location-bg.jpg");
+    background-size: cover;
+    background-position: center;
+    color: white;
+    text-align: center;
+}
+
+.location-hero h1{
+    font-size: 50px;
+    margin-bottom: 10px;
+}
+
+.location-content{
+    padding: 40px;
+    text-align: center;
+}
+
+.location-content h2{
+    margin-bottom: 10px;
+}
+
+iframe{
+    width: 90%;
+    max-width: 800px;
+    height: 400px;
+    border-radius: 10px;
+    margin-top: 20px;
+}
+</style>
+
+</head>
+<body>
+
+<div class="top">
+    <div class="logo">FoodyGo</div>
+    <div class="nav">
+        <a href="index.html">Home</a>
+        <a href="menu.html">Menu</a>
+        <a href="about.html">About</a>
+        <a href="location.html">Location</a>
+        <a href="contact.html">Contact Us</a>
+    </div>
+</div>
+
+<div class="location-hero">
+    <h1>Find Us Here</h1>
+    <p>We are located in the heart of Chennai</p>
+</div>
+
+<div class="location-content">
+    <h2>FoodyGo Restaurant</h2>
+    <p>Chennai, Tamil Nadu, India</p>
+    <p>Open: 10:00 AM - 11:00 PM</p>
+
+    <!-- Google Map Embed -->
+    <iframe 
+    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3916.385536129505!2d80.27071831428791!3d13.082680990780287!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a5265d9b8c7f8b1%3A0x1234567890abcdef!2sChennai!5e0!3m2!1sen!2sin!4v1690000000000"
+    allowfullscreen=""
+    loading="lazy">
+    </iframe>
+</div>
+
+</body>
+</html>

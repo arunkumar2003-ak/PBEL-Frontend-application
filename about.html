@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FoodyGo - About</title>
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="logo.avif">
+
+<style>
+body{
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+.about-section{
+    height: 90vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    background: linear-gradient(rgba(0,0,0,0.6),rgba(0,0,0,0.6)),
+                url("about-bg.jpg");
+    background-size: cover;
+    background-position: center;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+.about-section h1{
+    font-size: 60px;
+    margin-bottom: 20px;
+}
+
+.about-section p{
+    max-width: 700px;
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+.about-section button{
+    margin-top: 20px;
+    padding: 10px 20px;
+    background: orange;
+    border: none;
+    color: white;
+    font-size: 16px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.about-section button:hover{
+    background: darkorange;
+}
+</style>
+
+</head>
+<body>
+
+<div class="top">
+    <div class="logo">FoodyGo</div>
+    <div class="nav">
+        <a href="index.html">Home</a>
+        <a href="menu.html">Menu</a>
+        <a href="about.html">About</a>
+        <a href="location.html">Location</a>
+        <a href="contact.html">Contact Us</a>
+    </div>
+</div>
+
+<div class="about-section">
+    <h1>Welcome to FoodyGo</h1>
+    <p>
+        FoodyGo is your trusted online food delivery platform.
+        We bring delicious, fresh, and hygienic food right to your doorstep.
+        Fast delivery | Quality service | Affordable prices.
+    </p>
+    <button onclick="window.location.href='menu.html'">Explore Menu</button>
+</div>
+
+</body>
+</html>

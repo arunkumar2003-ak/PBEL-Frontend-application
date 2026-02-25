@@ -1,0 +1,327 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FoodyGo - Menu</title>
+<link rel="icon" href="logo.avif">
+
+<style>
+body{
+  margin:0;
+  font-family:Arial, sans-serif;
+  background:#f5f5f5;
+}
+
+/* Navbar */
+.top{
+  background:#222;
+  padding:15px 40px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+}
+
+.logo{
+  color:orange;
+  font-size:22px;
+  font-weight:bold;
+}
+
+.nav a{
+  color:white;
+  margin-left:20px;
+  text-decoration:none;
+}
+
+.nav a:hover{
+  color:orange;
+}
+
+.cart-box{
+  color:white;
+  font-weight:bold;
+}
+
+/* Title */
+h1{
+  text-align:center;
+  margin-top:30px;
+}
+
+/* Search */
+.search-box{
+  text-align:center;
+  margin:25px 0;
+}
+
+.search-box input{
+  width:300px;
+  padding:10px;
+  border-radius:5px;
+  border:1px solid #ccc;
+}
+
+/* Menu Grid */
+.menu-container{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+  gap:25px;
+  max-width:1400px;
+  margin:0 auto;
+  padding:20px;
+}
+
+.food-card{
+  background:white;
+  border-radius:10px;
+  box-shadow:0 5px 15px rgba(0,0,0,0.1);
+  padding:15px;
+  text-align:center;
+  transition:0.3s;
+}
+
+.food-card:hover{
+  transform:scale(1.05);
+}
+
+.food-card img{
+  width:100%;
+  height:200px;
+  object-fit:cover;
+  border-radius:10px;
+}
+
+.price{
+  color:red;
+  font-weight:bold;
+}
+
+.order-btn{
+  margin-top:10px;
+  padding:8px 15px;
+  background:orange;
+  border:none;
+  color:white;
+  border-radius:5px;
+  cursor:pointer;
+}
+
+.order-btn:hover{
+  opacity:0.9;
+}
+</style>
+</head>
+
+<body>
+
+<div class="top">
+  <div class="logo">FoodyGo</div>
+  <div class="nav">
+    <a href="index.html">Home</a>
+    <a href="menu.html">Menu</a>
+    <a href="contact.html">Contact</a>
+  </div>
+  <div class="cart-box">
+    🛒 <span id="cart-count">0</span> | ₹ <span id="total-price">0</span>
+  </div>
+</div>
+
+<h1>Our Delicious Menu</h1>
+
+<!-- Search -->
+<div class="search-box">
+  <input type="text" id="searchInput" placeholder="Search food..." onkeyup="searchFood()">
+</div>
+
+<!-- Menu Items -->
+<div class="menu-container">
+
+  <div class="food-card">
+    <img src="image3.webp">
+    <h3>Chicken Grill</h3>
+    <p class="price">₹120</p>
+    <button class="order-btn" onclick="toggleCart(this,120)">Add To Cart</button>
+  </div>
+
+  <div class="food-card">
+    <img src="cheese pizza.avif">
+    <h3>Cheese Pizza</h3>
+    <p class="price">₹250</p>
+    <button class="order-btn" onclick="toggleCart(this,250)">Add To Cart</button>
+  </div>
+
+  <div class="food-card">
+    <img src="image2.jpg">
+    <h3>Chicken Biryani</h3>
+    <p class="price">₹180</p>
+    <button class="order-btn" onclick="toggleCart(this,180)">Add To Cart</button>
+  </div>
+
+  <div class="food-card">
+    <img src="shawarma.jpg">
+    <h3>Shawarma</h3>
+    <p class="price">₹100</p>
+    <button class="order-btn" onclick="toggleCart(this,100)">Add To Cart</button>
+  </div>
+
+  <div class="food-card">
+    <img src="friedrice.jpg">
+    <h3>Fried Rice</h3>
+    <p class="price">₹140</p>
+    <button class="order-btn" onclick="toggleCart(this,140)">Add To Cart</button>
+  </div>
+
+  <div class="food-card">
+    <img src="icecream.png">
+    <h3>Ice Cream</h3>
+    <p class="price">₹90</p>
+    <button class="order-btn" onclick="toggleCart(this,90)">Add To Cart</button>
+  </div>
+
+  <div class="food-card">
+    <img src="sanwitch.jpg">
+    <h3>Sandwich</h3>
+    <p class="price">₹80</p>
+    <button class="order-btn" onclick="toggleCart(this,80)">Add To Cart</button>
+  </div>
+
+  <div class="food-card">
+    <img src="meals.jpg">
+    <h3>Full Meals</h3>
+    <p class="price">₹150</p>
+    <button class="order-btn" onclick="toggleCart(this,150)">Add To Cart</button>
+  </div>
+
+    <div class="food-card">
+    <img src="bun.jpg">
+    <h3>Butter Jam </h3>
+    <p class="price">₹150</p>
+    <button class="order-btn" onclick="toggleCart(this,150)">Add To Cart</button>
+  </div>
+
+
+    <div class="food-card">
+    <img src="apple.jpg">
+    <h3>Apple Juice</h3>
+    <p class="price">₹150</p>
+    <button class="order-btn" onclick="toggleCart(this,150)">Add To Cart</button>
+  </div>
+
+    <div class="food-card">
+    <img src="pilao.jpg">
+    <h3>Pulao</h3>
+    <p class="price">₹150</p>
+    <button class="order-btn" onclick="toggleCart(this,150)">Add To Cart</button>
+  </div>
+
+    <div class="food-card">
+    <img src="chapati.jpg">
+    <h3>Chapati</h3>
+    <p class="price">₹150</p>
+    <button class="order-btn" onclick="toggleCart(this,150)">Add To Cart</button>
+  </div>
+
+
+    <div class="food-card">
+    <img src="sambar.jpg">
+    <h3>Sambar Rice</h3>
+    <p class="price">₹150</p>
+    <button class="order-btn" onclick="toggleCart(this,150)">Add To Cart</button>
+  </div>
+
+
+    <div class="food-card">
+    <img src="curd rice.jpg">
+    <h3>curd Rice</h3>
+    <p class="price">₹150</p>
+    <button class="order-btn" onclick="toggleCart(this,150)">Add To Cart</button>
+  </div>
+
+
+
+    <div class="food-card">
+    <img src="parota.jpg">
+    <h3>Parota</h3>
+    <p class="price">₹150</p>
+    <button class="order-btn" onclick="toggleCart(this,150)">Add To Cart</button>
+  </div>
+
+    <div class="food-card">
+    <img src="lemon.jpg">
+    <h3>Lemon Rice</h3>
+    <p class="price">₹120</p>
+    <button class="order-btn" onclick="toggleCart(this,120)">Add To Cart</button>
+  </div>
+
+    <div class="food-card">
+    <img src="fishfry.jpg">
+    <h3>Fish Fry</h3>
+    <p class="price">₹120</p>
+    <button class="order-btn" onclick="toggleCart(this,120)">Add To Cart</button>
+  </div>
+
+
+    <div class="food-card">
+    <img src="idly.jpg">
+    <h3>idly</h3>
+    <p class="price">₹120</p>
+    <button class="order-btn" onclick="toggleCart(this,120)">Add To Cart</button>
+  </div>
+
+
+    <div class="food-card">
+    <img src="dosa.jpg">
+    <h3>Dosa</h3>
+    <p class="price">₹120</p>
+    <button class="order-btn" onclick="toggleCart(this,120)">Add To Cart</button>
+  </div>
+
+</div>
+
+<script>
+let cartCount = 0;
+let totalPrice = 0;
+
+function toggleCart(button, price) {
+
+  if(button.classList.contains("added")) {
+
+    cartCount--;
+    totalPrice -= price;
+
+    button.classList.remove("added");
+    button.innerText = "Add To Cart";
+    button.style.background = "orange";
+
+  } else {
+
+    cartCount++;
+    totalPrice += price;
+
+    button.classList.add("added");
+    button.innerText = "Cancel";
+    button.style.background = "red";
+  }
+
+  document.getElementById("cart-count").innerText = cartCount;
+  document.getElementById("total-price").innerText = totalPrice;
+}
+
+function searchFood(){
+  let input = document.getElementById("searchInput").value.toLowerCase();
+  let cards = document.querySelectorAll(".food-card");
+
+  cards.forEach(card => {
+    let title = card.querySelector("h3").innerText.toLowerCase();
+    if(title.includes(input)){
+      card.style.display = "block";
+    } else {
+      card.style.display = "none";
+    }
+  });
+}
+</script>
+
+</body>
+</html>
